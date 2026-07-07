@@ -27,4 +27,4 @@ Games. This policy is short because the app's data practices are simple:
 If the app's data practices ever change, this policy will be updated here
 before the change ships, and the effective date above will be revised.
 
-**Contact:** wade@wadeb.com
+**Contact:** wadetb@gmail.com
